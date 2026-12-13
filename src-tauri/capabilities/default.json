@@ -1,0 +1,10 @@
+{
+  "identifier": "default",
+  "description": "Default capability for CommanderDesk Desktop and Android",
+  "windows": ["main"],
+  "platforms": ["linux", "macOS", "windows", "android"],
+  "permissions": [
+    "core:default",
+    "shell:allow-open"
+  ]
+}

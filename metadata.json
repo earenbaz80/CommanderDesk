@@ -1,0 +1,6 @@
+{
+  "name": "CommanderDesk",
+  "description": "Escritorio remoto multiplataforma con múltiples conexiones simultáneas, transferencia de archivos, chat en tiempo real y cifrado de extremo a extremo.",
+  "requestFramePermissions": ["display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "phosphordesk-desktop",
+  "version": "1.0.0",
+  "description": "Cliente nativo de escritorio remoto PhosphorDesk para Windows, macOS y Linux",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win --x64 --arm64",
+    "build:mac": "electron-builder --mac --universal",
+    "build:linux": "electron-builder --linux AppImage deb rpm"
+  },
+  "dependencies": {
+    "@nut-tree/nut-js": "^4.2.0"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^25.1.8"
+  }
+}

@@ -1,0 +1,45 @@
+appId: com.phosphordesk.desktop
+productName: PhosphorDesk
+copyright: Copyright © 2026 PhosphorDesk
+directories:
+  output: release
+files:
+  - main.cjs
+  - preload.cjs
+  - input-injector.cjs
+  - ../dist/**/*
+win:
+  target:
+    - target: nsis
+      arch: [x64, arm64]
+    - target: msi
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+  icon: ../../public/pwa-512x512.png
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+mac:
+  category: public.app-category.utilities
+  target:
+    - target: dmg
+      arch: [universal]
+    - target: zip
+      arch: [universal]
+  hardenedRuntime: true
+  entitlements: build/entitlements.mac.plist
+  entitlementsInherit: build/entitlements.mac.plist
+  extendInfo:
+    NSScreenCaptureUsageDescription: PhosphorDesk requiere acceso para transmitir tu pantalla en sesiones remotas cifradas.
+    NSAccessibilityUsageDescription: PhosphorDesk requiere accesibilidad para controlar el ratón y teclado de forma remota.
+linux:
+  category: Network
+  target:
+    - AppImage
+    - deb
+    - rpm
+  desktop:
+    Name: PhosphorDesk
+    Comment: Escritorio remoto cifrado E2E
+    Categories: Network;RemoteAccess;
